@@ -2,22 +2,24 @@
   "archive_available_from": "2024-03-14",
   "available_rows": 66,
   "cohort": "HISTORICAL_RECONSTRUCTED_FREE",
-  "end": "2025-05-05",
+  "end": "2025-04-30",
   "fallback_policy": "Single Runs first; documented Previous Runs fixed lead selected conservatively when exact run is unavailable",
   "files": [
+    "data/v137/weather_2025-04.jsonl.gz",
     "data/v137/weather_2025-05.jsonl.gz"
   ],
-  "generated_at": "2026-11-29T19:11:50.550434+00:00",
+  "generated_at": "2026-12-01T00:18:31.127230+00:00",
   "lead_hours": 2,
-  "point_in_time_rows": 66,
+  "point_in_time_rows": 70,
   "promotion_eligible": false,
   "provider_counts": {
     "Open-Meteo Previous Runs / Best Match": 66
   },
-  "rows": 66,
+  "rows": 70,
   "schema": "v13-7-free-weather-backfill-report-v2",
-  "start": "2025-05-01",
+  "start": "2025-04-26",
   "status_counts": {
-    "available": 66
+    "available": 66,
+    "previous_runs_error:URLError": 4
   }
 }
