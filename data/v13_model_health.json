@@ -108,7 +108,7 @@
       "archive": "data/v137/mlb_state/mlb_state_2026-12-08.json.gz",
       "injured_list_transaction_signals": 0,
       "native_live": true,
-      "observed_at": "2026-12-08T00:28:36.821929+00:00",
+      "observed_at": "2026-12-08T22:20:08.548017+00:00",
       "point_in_time": true,
       "promotion_eligible": false,
       "roster_failures": [],
@@ -117,7 +117,7 @@
       "snapshot_day": "2026-12-08",
       "teams": 30,
       "transaction_error": null,
-      "transactions": 322
+      "transactions": 327
     },
     "paid_sources_required": false,
     "park_factors": {
@@ -470,7 +470,7 @@
       "stable_id_only": true,
       "unresolved_truncation": false
     },
-    "status": "DEGRADED",
+    "status": "HEALTHY",
     "team_history": {
       "cohort": "HISTORICAL_RECONSTRUCTED_FREE",
       "end": "2026-12-07",
@@ -495,32 +495,23 @@
       "start": "2026-03-01",
       "unique_games": 2429
     },
-    "warnings": [
-      "weather_previous_runs_fallback_used"
-    ],
+    "warnings": [],
     "weather": {
       "archive_available_from": "2024-03-14",
-      "available_rows": 65,
+      "available_rows": 0,
       "cohort": "HISTORICAL_RECONSTRUCTED_FREE",
-      "end": "2025-03-31",
+      "end": "2025-03-26",
       "fallback_policy": "Single Runs first; documented Previous Runs fixed lead selected conservatively when exact run is unavailable",
-      "files": [
-        "data/v137/weather_2025-03.jsonl.gz",
-        "data/v137/weather_2025-04.jsonl.gz"
-      ],
-      "generated_at": "2026-12-08T00:37:06.505430+00:00",
+      "files": [],
+      "generated_at": "2026-12-08T22:20:16.852197+00:00",
       "lead_hours": 2,
-      "point_in_time_rows": 65,
+      "point_in_time_rows": 0,
       "promotion_eligible": false,
-      "provider_counts": {
-        "Open-Meteo Previous Runs / Best Match": 65
-      },
-      "rows": 65,
+      "provider_counts": {},
+      "rows": 0,
       "schema": "v13-7-free-weather-backfill-report-v2",
-      "start": "2025-03-27",
-      "status_counts": {
-        "available": 65
-      }
+      "start": "2025-03-22",
+      "status_counts": {}
     }
   },
   "health_axes": {
